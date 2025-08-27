@@ -1,4 +1,5 @@
 # Complete Homeserver Setup Guide with CasaOS
+![](assets/snapshot-light.jpg "CasaOS Home Page")
 
 ## Table of Contents
 - [Why Everyone Should Have a Homeserver](#why-everyone-should-have-a-homeserver)
